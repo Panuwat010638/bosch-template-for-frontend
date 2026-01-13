@@ -77,15 +77,7 @@ export default function LoginSec01() {
             </Button>
           </form>
 
-          {/* Demo Credentials */}
-          <div className="mt-6 p-4 bg-gray-50 rounded-lg">
-            <p className="text-sm text-gray-600 font-medium mb-2">บัญชีทดสอบ:</p>
-            <div className="text-sm text-gray-500 space-y-1">
-              <p>Admin: admin@test.com / 123456</p>
-              <p>User: user@test.com / 123456</p>
-              <p>Demo: demo@test.com / 123456</p>
-            </div>
-          </div>
+          
         </div>
       </div>
     </section>
